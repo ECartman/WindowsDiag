@@ -11,8 +11,6 @@ Suite of Windows Diagnostics, Data Collection and Analysis tools
 | Content | Restored from |
 |---|---|
 | All tools | [`0ee1987`](../../commit/0ee19878d82b18f6a48f027dd6d3c55bc5a25bcd), February 28, 2021 |
-| `ALL/TSS/TTD/tss_tools_ttt.zip` | [`9c6c1a7`](../../commit/9c6c1a7a6512daa724dbbf48071a9563b15d5228), February 11, 2020 |
-| `ALL/psSDP/PartnerTTDRecorder_x86_x64.zip` | Last version before it was deleted on June 4, 2020 |
 | `NET/Containernet/containernet.zip` | Last version before it was deleted on January 13, 2021 |
 
 ## Before you use the tools
