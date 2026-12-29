@@ -209,7 +209,39 @@ WindowsDiag
 
 ## Credits and license
 
-The tools were created by their original authors, who are named in many of the scripts and readme files. See [LICENSE](LICENSE) for the license of the original project. Some tools have their own license or terms, which still apply.
+The tools were created by their original authors, who are named in many of the scripts and readme files. This fork keeps them available for historical purposes.
+
+The original project was published under the **[MIT License](LICENSE)**. Several tools, including TSS and psSDP, also have their own MIT License from **Microsoft Corporation**.
+
+### What the MIT License allows
+
+| Permission | What it means |
+|---|---|
+| ✅ **Commercial use** | You may use the tools for commercial purposes |
+| ✅ **Modification** | You may change the tools |
+| ✅ **Distribution** | You may share the tools, original or changed |
+| ✅ **Private use** | You may use and change the tools privately |
+
+These rights are granted free of charge, to any person who gets a copy. This is the text of the license:
+
+> Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to **use, copy, modify, merge, publish, distribute, sublicense, and/or sell** copies of the Software [...]
+
+**The condition:** keep the copyright notice and the license text in all copies.
+**The limits:** the tools come without any warranty, and the authors are not liable for damages.
+
+### Who granted the license
+
+| Copyright holder | MIT License file |
+|---|---|
+| **Microsoft Corporation** | [TSS](ALL/TSS/license.txt), [psSDP](ALL/psSDP/license.txt), [Trace-process](ALL/Trace-process/license.txt), [SetupReport](DND/SetupReport/license.txt), [CheckPCI](NET/CheckPCI/License.txt), [FixIt](NET/FixIt/License.txt) |
+| Milan Milosavljevic | [The original project](LICENSE), [UXTrace](UEX/UXTrace/LICENSE.txt) |
+| Josef Holzer | [DNS_SUFFIX_RESET](ALL/DNS_SUFFIX_RESET/license.txt), [ClusterHiveReaderFromClusterLog](SHA/ClusterHiveReaderFromClusterLog/license.txt), [GetLogs](SHA/GetLogs/license.txt), [ShaCollector](SHA/ShaCollector/license.txt) |
+| Walter Eder | [offline-SDPcheck](NET/offline-SDPcheck/license.txt) |
+
+### Exceptions
+
+- **Time Travel Debugging (TTD)** is not under the MIT License. It has its own Microsoft Software License Terms, which do not allow sharing or redistribution. You can find them in `x64/EULA.txt`, inside `ALL/TSS/TTD/tss_tools_ttt.zip`.
+- Other programs that are included in the packages may also have their own terms, which still apply.
 
 ## DISCLAIMER:
 THE SOFTWARE IN THIS REPOSITORY IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. 
