@@ -238,10 +238,9 @@ These rights are granted free of charge, to any person who gets a copy. This is 
 | Josef Holzer | [DNS_SUFFIX_RESET](ALL/DNS_SUFFIX_RESET/license.txt), [ClusterHiveReaderFromClusterLog](SHA/ClusterHiveReaderFromClusterLog/license.txt), [GetLogs](SHA/GetLogs/license.txt), [ShaCollector](SHA/ShaCollector/license.txt) |
 | Walter Eder | [offline-SDPcheck](NET/offline-SDPcheck/license.txt) |
 
-### Exceptions
+### Other programs
 
-- **Time Travel Debugging (TTD)** is not under the MIT License. It has its own Microsoft Software License Terms, which do not allow sharing or redistribution. You can find them in `x64/EULA.txt`, inside `ALL/TSS/TTD/tss_tools_ttt.zip`.
-- Other programs that are included in the packages may also have their own terms, which still apply.
+Some packages include other programs, which may have their own license terms.
 
 ## DISCLAIMER:
 THE SOFTWARE IN THIS REPOSITORY IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. 
